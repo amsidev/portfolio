@@ -1,11 +1,74 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+import Badge from "../components/Badge.astro";
+import SocialPill from "../components/SocialPill.astro";
+import SectionContainer from "../components/SectionContainer.astro";
+import LinkedInIcon from "../icons/LinkedIn.astro";
+import GitHubIcon from "../icons/GitHub.astro"
+import MailIcon from "../icons/Mail.astro"
+import Experience from "../components/Experience.astro";
+import Briefcase from "../icons/Briefcase.astro";
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Prfolio de Ismael - Desarrollador y Programador Web con 2 años de experiencia"
+description="Contrata a Ismael Para crear aplicaciones Web y móvil. "
+>
+	<main>
+		<SectionContainer class="py-44 pb-24">
+			<img
+				class="rounded-full w-22 h-22 mb-4"
+				src="https://imgs.search.brave.com/udjp_IEXiqsXP8HYymCc_U3U6NzDDftEIBt8LMxTkwA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE3LzY1LzgzLzk1/LzM2MF9GXzE3NjU4/Mzk1MzFfSTFPWlpH/aXJ3RGlCSDZsaWo0/ZDBXaGo1Y05GZEV4/WnMuanBn"
+				alt="Foto Ismael"
+			/>
+
+			<h1
+				class="text-white text-5xl font-bold flex flex-row gap-x-4 pb-10"
+			>
+				Hey, Soy Ismael
+				<a
+					href="https://mx.linkedin.com/"
+					target="_blank"
+					rel="contacto"
+					class="flex justify-center items-center"
+				>
+					<Badge>Disponible para trabajar</Badge>
+				</a>
+			</h1>
+
+			<h2 class="text-2xl opacity-80 text-wrap">
+				Recien egresado con <span class="text-yellow-200"
+					>2 años de experiencia desarrollando proyectos de forma
+					personal y para mi residencia profesional.
+				</span>
+				<span class="text-red-200">De Morelos, México.</span>
+				Especialicado en tener siempe un crecimiento.
+			</h2>
+
+			<nav class="flex gap-x-2 mt-8">
+				<SocialPill href="https://mx.linkedin.com/">
+					<LinkedInIcon class="size-6"/>
+					LinkedIn
+				</SocialPill>
+				<SocialPill href="https://github.com/amsidev">
+					<GitHubIcon class="size-6"/>
+					GitHub
+				</SocialPill>
+				<SocialPill href="https://mail.google.com">
+					<MailIcon class="size-6"/>
+					ismaelramirez.dev@gmail.com
+				</SocialPill>
+			</nav>
+		</SectionContainer>
+
+		<SectionContainer id="experience">
+			<h2 class="flex gap-x-2 items-center text-2xl font-semibold mb-6">
+				<Briefcase class="size-8"/>
+				Experiencia Laboral
+			</h2>
+			<Experience/>
+		</SectionContainer>
+	</main>
 </Layout>
