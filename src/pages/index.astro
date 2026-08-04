@@ -3,11 +3,13 @@ import Layout from "../layouts/Layout.astro";
 import Badge from "../components/Badge.astro";
 import SocialPill from "../components/SocialPill.astro";
 import SectionContainer from "../components/SectionContainer.astro";
-import LinkedInIcon from "../icons/LinkedIn.astro";
-import GitHubIcon from "../icons/GitHub.astro"
-import MailIcon from "../icons/Mail.astro"
+import LinkedInIcon from "../icons/LinkedInIcon.astro";
+import GitHubIcon from "../icons/GitHubIcon.astro"
+import MailIcon from "../icons/MailIcon.astro"
 import Experience from "../components/Experience.astro";
-import Briefcase from "../icons/Briefcase.astro";
+import Briefcase from "../icons/BriefcaseIcon.astro";
+import CodeIcon from "../icons/CodeIcon.astro";
+import Project from "../components/Project.astro";
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
@@ -17,7 +19,7 @@ import Briefcase from "../icons/Briefcase.astro";
 description="Contrata a Ismael Para crear aplicaciones Web y móvil. "
 >
 	<main class="px-5">
-		<SectionContainer class="py-44 pb-24">
+		<SectionContainer class="py-44 pb-32">
 			<img
 				class="rounded-full w-22 h-22 mb-4"
 				src="https://imgs.search.brave.com/udjp_IEXiqsXP8HYymCc_U3U6NzDDftEIBt8LMxTkwA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE3LzY1LzgzLzk1/LzM2MF9GXzE3NjU4/Mzk1MzFfSTFPWlpH/aXJ3RGlCSDZsaWo0/ZDBXaGo1Y05GZEV4/WnMuanBn"
@@ -29,7 +31,7 @@ description="Contrata a Ismael Para crear aplicaciones Web y móvil. "
 			>
 				Hey, I'm Ismael
 				<a
-					href="https://mx.linkedin.com/"
+					href="https://www.linkedin.com/in/ismael-rodrigo-dev"
 					target="_blank"
 					rel="contacto"
 					class="flex justify-center items-center"
@@ -48,7 +50,7 @@ description="Contrata a Ismael Para crear aplicaciones Web y móvil. "
 			</h2>
 
 			<nav class="flex gap-4 mt-8 flex-wrap">
-				<SocialPill href="https://www.linkedin.com/ismael-rodrigo-ramírez-casarreal-340b43320">
+				<SocialPill href="https://www.linkedin.com/in/ismael-rodrigo-dev">
 					<LinkedInIcon class="size-4 md:size-6"/>
 					LinkedIn
 				</SocialPill>
@@ -64,11 +66,20 @@ description="Contrata a Ismael Para crear aplicaciones Web y móvil. "
 		</SectionContainer>
 
 		<SectionContainer id="experience">
-			<h2 class="flex gap-x-2 items-center text-2xl font-semibold mb-6">
+			<h2 class="flex gap-x-2 items-center text-3xl font-semibold mb-6">
 				<Briefcase class="size-8"/>
 				Experiencia Laboral
 			</h2>
 			<Experience/>
 		</SectionContainer>
+
+		<SectionContainer id="projects">
+			<h2 class="flex gap-x-2 items-center text-3xl font-semibold mb-6">
+				<CodeIcon class="size-8"/>
+				Projects
+			</h2>
+			<Project/>
+		</SectionContainer>
+
 	</main>
 </Layout>

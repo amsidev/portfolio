@@ -1,0 +1,209 @@
+---
+import ReactIcon from "../icons/ReactIcon.astro";
+import TailwindIcon from "../icons/TailwindIcon.astro";
+import CSSIcon from "../icons/CSSIcon.astro";
+import JavaScriptIcon from "../icons/JavaScriptIcon.astro";
+
+const TAGS = {
+    REACT: {
+        name: "React",
+        class: "bg-white text-[#61DBFB]",
+        icon: ReactIcon,
+    },
+    TAILWIND: {
+        name: "Tailwind",
+        class: "bg-[#003159] text-white",
+        icon: TailwindIcon,
+    },
+    CSS: {
+        name: "CSS",
+        class: "bg-[#639] text-[#639]",
+        icon: CSSIcon,
+    },
+    JS: {
+        name: "Js",
+        class: "bg-[#F0DB4F] text-[#F0DB4F]",
+        icon: JavaScriptIcon,
+    },
+};
+
+const PROJECTS = [
+    {
+        title: "Weather App",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://consultaclimaconzodreact.netlify.app/",
+        github: "#",
+        image: "/projects/weather.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Calorie Tracker con contextApi",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://calorietrackercontextapireact.netlify.app/",
+        github: "#",
+        image: "/projects/CalorieTracker.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Planificador de gastos con contextApi",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://contadordegastoscontextapicursoreact.netlify.app/",
+        github: "#",
+        image: "/projects/PlanificadorDeGastos.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "calculadora de propinas con reducer",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://calculadora-propinas-reducer-react.netlify.app/",
+        github: "#",
+        image: "/projects/Propinas.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Guitarla con reducer",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://guitarla-con-ts-reducer-react.netlify.app/",
+        github: "#",
+        image: "/projects/Guitarla.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Calorie Tracker",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://react-calorietracker.netlify.app/",
+        github: "#",
+        image: "/projects/CalorieTracker.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Calculadora de propinas",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://react-calculadorapropinas.netlify.app/",
+        github: "#",
+        image: "/projects/Propinas.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Guitarla ts",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://guitarla-con-ts-reducer-react.netlify.app/",
+        github: "#",
+        image: "/projects/Guitarla.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Arquitectura",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://arquitectura-curso-css.netlify.app/",
+        github: "#",
+        image: "/projects/Arquitectura.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Audifonos",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://audifonos-curso-css.netlify.app/",
+        github: "#",
+        image: "/projects/Audifonos.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Muebleria",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://muebleria-curso-css.netlify.app/",
+        github: "#",
+        image: "/projects/Muebleria.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Registro de Pacientes Veterinaria",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://form-pacientes-veterinaria-curso-js.netlify.app/",
+        github: "#",
+        image: "/projects/PacientesVeterinaria.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Gastos Semanal",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://gastos-semanal-surso-js.netlify.app/",
+        github: "#",
+        image: "/projects/GastoSemanal.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Cotizador de autos",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://courageous-profiterole-11229b.netlify.app/",
+        github: "#",
+        image: "/projects/CotizadorDeAutos.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Local Storage",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://illustrious-kitten-20fe1a.netlify.app/",
+        github: "#",
+        image: "/projects/LocalStorage.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Buscador de autos",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://fanciful-sopapillas-021087.netlify.app/",
+        github: "#",
+        image: "/projects/BuscadorAutos.webp",
+        tags: [ TAGS.REACT, TAGS.TAILWIND],
+    },
+    {
+        title: "Carrito de Compras",
+        description:
+            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+        link: "https://magnificent-chebakia-a14d42.netlify.app/",
+        github: "#",
+        image: "/projects/CarritoDeCompras.webp",
+        tags: [ TAGS.CSS, TAGS.JS],
+    },
+];
+---
+
+{
+    PROJECTS.map(({ title, description, image, tags }) => (
+        <article>
+            <h3 class="text-2xl font-semibold text-yellow-200 mb-2">{title}</h3>
+            <p class="text-lg mb-4 text-pretty">{description}</p>
+            <ul class="flex gap-x-4 mb-4 flex-wrap">
+                {tags.map((tag) => (
+                    <li>
+                        <span class={`flex items-center gap-x-2 rounded-full text-sm ${tag.class} py-1 px-3`}>
+                            <tag.icon class="size-8"/> 
+                            {tag.name}
+                        </span>
+                    </li>
+                ))}
+            </ul>
+            <img
+                class="rounded-lg shadow-2xl shadow-white/10"
+                src={image}
+                alt={`Screenshot of the project ${image}`}
+            />
+        </article>
+    ))
+}
