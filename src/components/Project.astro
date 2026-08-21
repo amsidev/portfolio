@@ -3,6 +3,7 @@ import ReactIcon from "../icons/ReactIcon.astro";
 import TailwindIcon from "../icons/TailwindIcon.astro";
 import CSSIcon from "../icons/CSSIcon.astro";
 import JavaScriptIcon from "../icons/JavaScriptIcon.astro";
+import TypeScriptIcon from "../icons/TypeScriptIcon.astro";
 
 const TAGS = {
     REACT: {
@@ -25,9 +26,23 @@ const TAGS = {
         class: "bg-[#F0DB4F] text-[#F0DB4F]",
         icon: JavaScriptIcon,
     },
+    TS: {
+        name: "TypeScript",
+        class: "bg-[#3178C6] text-[#FFF]",
+        icon: TypeScriptIcon,
+    },
 };
 
 const PROJECTS = [
+    {
+        title: "Bebidas — Cocktail Recipe Finder",
+        description:
+            "A responsive React and TypeScript app that searches cocktail recipes through TheCocktailDB API. Users can filter by ingredient and category, view recipe details, and manage a favorites list persisted in localStorage. Built with Zustand for state management, Zod for API validation, and Tailwind CSS for styling.",
+        link: "https://consultaclimaconzodreact.netlify.app/",
+        github: "#",
+        image: "/projects/weather.webp",
+        tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
+    },
     {
         title: "Weather App",
         description:
@@ -35,152 +50,125 @@ const PROJECTS = [
         link: "https://consultaclimaconzodreact.netlify.app/",
         github: "#",
         image: "/projects/weather.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
     },
     {
-        title: "Calorie Tracker con contextApi",
+        title: "Calorie Tracker – React & Context API",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "A calorie tracking app built with React, TypeScript, Tailwind CSS, and Headless UI, using useReducer and Context API for state management. It calculates the calorie balance based on food intake versus exercise, letting users log both categories and see real-time updates to their daily calorie count.",
         link: "https://calorietrackercontextapireact.netlify.app/",
         github: "#",
         image: "/projects/CalorieTracker.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
     },
     {
-        title: "Planificador de gastos con contextApi",
+        title: "Expense Planner – React & Context API",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "A budget planning app built with React, Tailwind CSS, and Headless UI, using useReducer and Context API for global state management. Users can plan expenses against a set budget, with full CRUD functionality to edit and delete entries, plus category-based filtering to quickly find specific expenses.",
         link: "https://contadordegastoscontextapicursoreact.netlify.app/",
         github: "#",
         image: "/projects/PlanificadorDeGastos.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
     },
     {
-        title: "calculadora de propinas con reducer",
+        title: "Tip & Consumption Calculator",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
-        link: "https://calculadora-propinas-reducer-react.netlify.app/",
-        github: "#",
-        image: "/projects/Propinas.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
-    },
-    {
-        title: "Guitarla con reducer",
-        description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
-        link: "https://guitarla-con-ts-reducer-react.netlify.app/",
-        github: "#",
-        image: "/projects/Guitarla.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
-    },
-    {
-        title: "Calorie Tracker",
-        description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
-        link: "https://react-calorietracker.netlify.app/",
-        github: "#",
-        image: "/projects/CalorieTracker.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
-    },
-    {
-        title: "Calculadora de propinas",
-        description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "Tip & Consumption Calculator is a responsive web app for managing dining orders and calculating tips. Users browse a menu, add or remove items (with automatic quantity handling), select a tip rate, and see live subtotal, tip, and grand total before saving the order. The UI is split into reusable components (MenuItem, OrderContents, TipPorcentageForms, OrderTotals) with centralized logic in a custom useOrder hook.",
         link: "https://react-calculadorapropinas.netlify.app/",
         github: "#",
         image: "/projects/Propinas.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
     },
     {
-        title: "Guitarla ts",
+        title: "Guitarla – React Shopping Cart with State Management",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "A responsive e-commerce site built with React, TypeScript, and Tailwind CSS, using useReducer to manage cart state in a scalable way. The app handles adding, removing, and updating items in the shopping cart, with data persisted through Local Storage so the cart survives page reloads.",
         link: "https://guitarla-con-ts-reducer-react.netlify.app/",
         github: "#",
         image: "/projects/Guitarla.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
     },
     {
-        title: "Arquitectura",
+        title: "Patient Manager – Veterinary Records App",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
-        link: "https://arquitectura-curso-css.netlify.app/",
-        github: "#",
-        image: "/projects/Arquitectura.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
-    },
-    {
-        title: "Audifonos",
-        description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
-        link: "https://audifonos-curso-css.netlify.app/",
-        github: "#",
-        image: "/projects/Audifonos.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
-    },
-    {
-        title: "Muebleria",
-        description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
-        link: "https://muebleria-curso-css.netlify.app/",
-        github: "#",
-        image: "/projects/Muebleria.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
-    },
-    {
-        title: "Registro de Pacientes Veterinaria",
-        description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "A patient management app for a veterinary clinic, built with vanilla JavaScript and Tailwind CSS. It applies form validation and Local Storage to register, edit, and delete patient records, keeping data persistent across sessions without a backend..",
         link: "https://form-pacientes-veterinaria-curso-js.netlify.app/",
         github: "#",
         image: "/projects/PacientesVeterinaria.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.CSS, TAGS.JS],
     },
     {
-        title: "Gastos Semanal",
+        title: "Weekly Budget Tracker",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "A budget management tool built with vanilla JavaScript and CSS to track weekly expenses against a set budget. The project applies form validation, array methods, and DOM scripting to add and remove expenses dynamically, updating the remaining budget in real time and preventing invalid entries.",
         link: "https://gastos-semanal-surso-js.netlify.app/",
         github: "#",
         image: "/projects/GastoSemanal.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.CSS, TAGS.JS],
     },
     {
-        title: "Cotizador de autos",
+        title: "Car Insurance Quote Calculator",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "An insurance quoting tool built with vanilla JavaScript and CSS, using prototypes, arrays, and DOM scripting to calculate a quote based on user-selected options (brand, year, insurance type, etc.). Object-oriented patterns via prototypes were applied to structure the quoting logic and keep the calculation process organized and reusable.",
         link: "https://courageous-profiterole-11229b.netlify.app/",
         github: "#",
         image: "/projects/CotizadorDeAutos.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.CSS, TAGS.JS],
     },
     {
-        title: "Local Storage",
+        title: "Local Storage App – Client-Side Data Persistence",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "A small project built with vanilla JavaScript and CSS to practice persisting data in the browser using the Local Storage API. It covers storing, retrieving, and updating data so information remains available across page reloads, without relying on a backend or database.",
         link: "https://illustrious-kitten-20fe1a.netlify.app/",
         github: "#",
         image: "/projects/LocalStorage.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [TAGS.CSS, TAGS.JS],
     },
     {
-        title: "Buscador de autos",
+        title: "Car Filter – Dynamic Search & Filtering",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "A car search tool built with vanilla JavaScript and CSS, applying array methods, event handling, and DOM scripting to filter results based on user-selected criteria. Filters update the displayed car list in real time, demonstrating practical use of array manipulation (filter, map) and dynamic rendering without external libraries.",
         link: "https://fanciful-sopapillas-021087.netlify.app/",
         github: "#",
         image: "/projects/BuscadorAutos.webp",
-        tags: [ TAGS.REACT, TAGS.TAILWIND],
+        tags: [ TAGS.CSS, TAGS.JS],
     },
     {
-        title: "Carrito de Compras",
+        title: "Shopping Cart – DOM Manipulation & Event Handling",
         description:
-            "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
+            "An interactive shopping cart built with vanilla JavaScript and CSS to practice core front-end fundamentals. It uses dynamic DOM manipulation and event-driven functions to add, remove, and update items in real time, keeping cart totals and the UI in sync — no frameworks, just plain JS.",
         link: "https://magnificent-chebakia-a14d42.netlify.app/",
         github: "#",
         image: "/projects/CarritoDeCompras.webp",
-        tags: [ TAGS.CSS, TAGS.JS],
+        tags: [TAGS.CSS, TAGS.JS],
     },
+        {
+        title: "Furniture Store – Responsive Layout",
+        description:
+            "A responsive furniture store website built with CSS, focused on layout and styling fundamentals. CSS Grid was used to create an image gallery, alongside custom styling for forms, typography, and navigation across different views, resulting in a clean, fully responsive design.",
+        link: "https://muebleria-curso-css.netlify.app/",
+        github: "#",
+        image: "/projects/Muebleria.webp",
+        tags: [TAGS.CSS],
+    },
+    {
+        title: "Architecture Studio – Responsive Website",
+        description:
+            "A responsive architecture studio website built with CSS, using CSS Grid to structure an image gallery along with background images throughout the layout. The project also applies custom text styling and consistent navigation design across different views.",
+        link: "https://arquitectura-curso-css.netlify.app/",
+        github: "#",
+        image: "/projects/Arquitectura.webp",
+        tags: [TAGS.CSS],
+    },
+    {
+        title: "Headphones Landing Page – Responsive Design",
+        description:
+            "A responsive landing page for a headphones product, built with CSS to practice layout and visual styling. CSS Grid was used for the page structure, along with custom animations and text styling — including sizing and gradient effects — to create an engaging, modern look.",
+        link: "https://audifonos-curso-css.netlify.app/",
+        github: "#",
+        image: "/projects/Audifonos.webp",
+        tags: [TAGS.CSS],
+    }
 ];
 ---
 
@@ -192,15 +180,17 @@ const PROJECTS = [
             <ul class="flex gap-x-4 mb-4 flex-wrap">
                 {tags.map((tag) => (
                     <li>
-                        <span class={`flex items-center gap-x-2 rounded-full text-sm ${tag.class} py-1 px-3`}>
-                            <tag.icon class="size-8"/> 
+                        <span
+                            class={`flex items-center gap-x-2 rounded-full text-sm ${tag.class} py-1 px-3`}
+                        >
+                            <tag.icon class="size-8" />
                             {tag.name}
                         </span>
                     </li>
                 ))}
             </ul>
             <img
-                class="rounded-lg shadow-2xl shadow-white/10"
+                class="rounded-lg shadow-2xl shadow-white/10 mb-15"
                 src={image}
                 alt={`Screenshot of the project ${image}`}
             />
