@@ -4,6 +4,7 @@ import TailwindIcon from "../icons/TailwindIcon.astro";
 import CSSIcon from "../icons/CSSIcon.astro";
 import JavaScriptIcon from "../icons/JavaScriptIcon.astro";
 import TypeScriptIcon from "../icons/TypeScriptIcon.astro";
+import GitHubIcon from "../icons/GitHubIcon.astro";
 
 const TAGS = {
     REACT: {
@@ -35,12 +36,22 @@ const TAGS = {
 
 const PROJECTS = [
     {
-        title: "Bebidas — Cocktail Recipe Finder",
+        title: "UpTask – Collaborative Task Management Platform",
+        description:
+            "A full-stack web application for collaborative task management, enabling teams to organize projects and work together securely. It features complete user authentication and authorization to protect data integrity across accounts, along with email confirmation and password recovery via Nodemailer. Built with React, TypeScript, and TanStack Query on the frontend, and Express, MongoDB, and Zod on the backend for schema validation — with React Router DOM handling navigation, Tailwind CSS for styling, and Axios for API communication.",
+        link: "https://uptask-frontend-flame-sigma.vercel.app/",
+        repoFrontend: "https://github.com/amsidev/uptask_frontend",
+        repoBackend: "https://github.com/amsidev/uptask_backend",
+        image: "/projects/Uptask.webp",
+        tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
+    },
+    {
+        title: "Drinks — Cocktail Recipe Finder",
         description:
             "A responsive React and TypeScript app that searches cocktail recipes through TheCocktailDB API. Users can filter by ingredient and category, view recipe details, and manage a favorites list persisted in localStorage. Built with Zustand for state management, Zod for API validation, and Tailwind CSS for styling.",
-        link: "https://consultaclimaconzodreact.netlify.app/",
-        github: "#",
-        image: "/projects/weather.webp",
+        link: "https://drinkscocktailrecipe.netlify.app/",
+        repoFrontend: "https://github.com/amsidev/Buscador-de-Bebidas-React-TypeScript",
+        image: "/projects/Drinks.webp",
         tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
     },
     {
@@ -48,7 +59,7 @@ const PROJECTS = [
         description:
             "An application that provides real-time weather information for any location, using the OpenWeatherMap API.",
         link: "https://consultaclimaconzodreact.netlify.app/",
-        github: "#",
+        repoFrontend: "https://github.com/amsidev/Buscador-de-clima",
         image: "/projects/weather.webp",
         tags: [TAGS.REACT, TAGS.TAILWIND, TAGS.TS],
     },
@@ -131,7 +142,7 @@ const PROJECTS = [
         link: "https://fanciful-sopapillas-021087.netlify.app/",
         github: "#",
         image: "/projects/BuscadorAutos.webp",
-        tags: [ TAGS.CSS, TAGS.JS],
+        tags: [TAGS.CSS, TAGS.JS],
     },
     {
         title: "Shopping Cart – DOM Manipulation & Event Handling",
@@ -142,7 +153,7 @@ const PROJECTS = [
         image: "/projects/CarritoDeCompras.webp",
         tags: [TAGS.CSS, TAGS.JS],
     },
-        {
+    {
         title: "Furniture Store – Responsive Layout",
         description:
             "A responsive furniture store website built with CSS, focused on layout and styling fundamentals. CSS Grid was used to create an image gallery, alongside custom styling for forms, typography, and navigation across different views, resulting in a clean, fully responsive design.",
@@ -168,15 +179,43 @@ const PROJECTS = [
         github: "#",
         image: "/projects/Audifonos.webp",
         tags: [TAGS.CSS],
-    }
+    },
 ];
 ---
 
 {
-    PROJECTS.map(({ title, description, image, tags }) => (
+    PROJECTS.map(({ title, description, link, repoFrontend, repoBackend, image, tags }) => (
         <article>
-            <h3 class="text-2xl font-semibold text-yellow-200 mb-2">{title}</h3>
+            <h3 class="text-2xl font-semibold text-yellow-200 mb-2">
+                <a href={link} target="_blank" rel="noreferrer">
+                    {title}
+                </a>
+            </h3>
             <p class="text-lg mb-4 text-pretty">{description}</p>
+            <nav class="flex gap-3 mb-4 flex-wrap" aria-label={`Repositories for ${title}`}>
+                {repoFrontend && (
+                    <a
+                        href={repoFrontend}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-center gap-x-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm transition hover:bg-white/10"
+                    >
+                        <GitHubIcon class="size-5" />
+                        Frontend
+                    </a>
+                )}
+                {repoBackend && (
+                    <a
+                        href={repoBackend}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-center gap-x-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm transition hover:bg-white/10"
+                    >
+                        <GitHubIcon class="size-5" />
+                        Backend
+                    </a>
+                )}
+            </nav>
             <ul class="flex gap-x-4 mb-4 flex-wrap">
                 {tags.map((tag) => (
                     <li>
@@ -189,11 +228,18 @@ const PROJECTS = [
                     </li>
                 ))}
             </ul>
-            <img
-                class="rounded-lg shadow-2xl shadow-white/10 mb-15"
-                src={image}
-                alt={`Screenshot of the project ${image}`}
-            />
+            <a
+                href={link}
+                target="_blank"
+                rel="noreferrer"
+                class="block overflow-hidden rounded-lg shadow-2xl shadow-white/10 mb-15"
+            >
+                <img
+                    class="transition-transform duration-300 ease-out hover:scale-105"
+                    src={image}
+                    alt={`Screenshot of the project ${title}`}
+                />
+            </a>
         </article>
     ))
 }
