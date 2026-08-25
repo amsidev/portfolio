@@ -1,28 +1,19 @@
 ---
-
-import ExperienceItem from "./ExperienceItem.astro"
-const Experiencie = [
-    {
-        date: "At present",
-        title: "Microservices CFDI 4.0 Invoicing Platform",
-        description: "Developed an electronic invoicing (CFDI) system for Telmedia S.A. de C.V. built in compliance with Mexico's SAT (Servicio de Administración Tributaria) CFDI 4.0 specification, covering invoice generation, stamping (timbrado), and validation through a certified PAC (Proveedor Autorizado de Certificación).",
-        link: '#'
-    },
-    {
-        date: "February 2022",
-        title: "Application UI code in Tailwind CSS",
-        description: "Get access to over 20+ pages including a dashboard layout, charts, kanban board, calendar, and pre-order E-commerce & Marketing pages.",
-        link: 'jkfjkld'
-    }
-]
+import ExperienceItem from "./ExperienceItem.astro";
+import { EXPERIENCE } from "../data/experience";
 ---
 
-<ol class="relative border-s border-default ml-3">      
-    {Experiencie.map( experiencie => (
-        <li class="mb-10 ms-4">
-            <ExperienceItem {...experiencie} />
-        </li>
-    ))
-    }     
+<ol class="relative border-s border-default ml-3">
+	{
+		EXPERIENCE.map(({ date, title, description, link }) => (
+			<li class="mb-10 ms-4">
+				<ExperienceItem
+					date={date}
+					title={title}
+					description={description}
+					link={link}
+				/>
+			</li>
+		))
+	}
 </ol>
-

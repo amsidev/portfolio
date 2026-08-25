@@ -7,13 +7,14 @@ import Footer from "../components/Footer.astro";
 interface Props {
 	title: string;
 	description: string;
+	locked?: boolean;
 }
 
-const { description, title } = Astro.props;
+const { description, title, locked = false } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class:list={[locked && "h-dvh overflow-hidden"]}>
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
@@ -23,8 +24,13 @@ const { description, title } = Astro.props;
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 	</head>
-	<body>
-		<div class="relative min-h-screen w-full bg-black">
+	<body class:list={[locked && "h-dvh overflow-hidden"]}>
+		<div
+			class:list={[
+				"relative w-full bg-black",
+				locked ? "h-dvh overflow-hidden" : "min-h-screen",
+			]}
+		>
 			<!-- Fondo: líneas -->
 			<div
 				class="absolute inset-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-size-[14px_24px]"
@@ -37,10 +43,23 @@ const { description, title } = Astro.props;
 			</div>
 
 			<!-- Contenido por encima del fondo -->
-			<div class="relative z-10">
+			<div
+				class:list={[
+					"relative z-10",
+					locked && "flex h-dvh flex-col overflow-hidden",
+				]}
+			>
 				<Header />
-				<slot />
-				<Footer />
+				{
+					locked ? (
+						<div class="min-h-0 flex-1 overflow-hidden">
+							<slot />
+						</div>
+					) : (
+						<slot />
+					)
+				}
+				<Footer compact={locked} />
 			</div>
 		</div>
 	</body>
