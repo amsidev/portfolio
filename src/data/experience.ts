@@ -1,3 +1,6 @@
+import type { ImageMetadata } from "astro";
+import drinksWebp from "../assets/projects/Drinks.webp";
+
 export interface ExperienceEntry {
 	date: string;
 	title: string;
@@ -9,7 +12,7 @@ export interface ExperienceEntry {
 	year?: string;
 	deliverables?: string[];
 	imagesDescription?: string[];
-	linkImages?: string[];
+	linkImages?: ImageMetadata[];
 }
 
 export const EXPERIENCE: ExperienceEntry[] = [
@@ -44,12 +47,12 @@ export const EXPERIENCE: ExperienceEntry[] = [
 			'"Services" view — Admin role.',
 		],
 		linkImages: [
-			"/projects/Drinks.webp",
-			"/projects/Drinks.webp",
-			"/projects/Drinks.webp",
-			"/projects/Drinks.webp",
-			"/projects/Drinks.webp",
-			"/projects/Drinks.webp",
+			drinksWebp,
+			drinksWebp,
+			drinksWebp,
+			drinksWebp,
+			drinksWebp,
+			drinksWebp,
 		],
 		link: "/experience/company-website",
 	},

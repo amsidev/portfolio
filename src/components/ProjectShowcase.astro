@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import type { ExperienceEntry } from "../data/experience";
 
 interface Props {
@@ -72,9 +73,14 @@ const slides = (project.linkImages ?? []).map((src, index) => ({
 				</div>
 
 				<figure class="min-h-0 overflow-hidden border-t border-white/10 lg:border-t-0 lg:border-l">
-					<img
+					<Image
 						src={slide.src}
 						alt={slide.caption}
+						widths={[640, 960, 1280, 1920]}
+						sizes="(min-width: 1024px) 55vw, 100vw"
+						loading={index === 0 ? "eager" : "lazy"}
+						fetchpriority={index === 0 ? "high" : undefined}
+						decoding="async"
 						class="h-full w-full object-cover object-top"
 					/>
 				</figure>
