@@ -27,7 +27,7 @@ const { description, title, locked = false } = Astro.props;
 	<body class:list={[locked && "h-dvh overflow-hidden"]}>
 		<div
 			class:list={[
-				"relative w-full bg-black",
+				"absolute inset-0 w-full overflow-x-clip bg-black",
 				locked ? "h-dvh overflow-hidden" : "min-h-screen",
 			]}
 		>
@@ -38,7 +38,7 @@ const { description, title, locked = false } = Astro.props;
 			</div>
 			<!-- Fondo: difuminado -->
 			<div
-				class="absolute left-0 right-0 top-[-10%] h-250 w-250 rounded-full bg-[radial-gradient(circle_400px_at_50%_300px,#fbfbfb36,#000)]"
+				class="absolute left-1/2 top-[-10%] h-250 w-250 -translate-x-1/2 rounded-full bg-[radial-gradient(circle_400px_at_50%_300px,#fbfbfb36,#000)]"
 			>
 			</div>
 

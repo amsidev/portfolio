@@ -7,6 +7,8 @@ dist/
 # dependencies
 node_modules/
 .viscode/
+.vscode/
+.cursor/
 
 # logs
 npm-debug.log*
