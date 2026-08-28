@@ -27,7 +27,7 @@ const { description, title, locked = false } = Astro.props;
 	<body class:list={[locked && "h-dvh overflow-hidden"]}>
 		<div
 			class:list={[
-				"absolute inset-0 w-full overflow-x-clip bg-black",
+				"sticky inset-0 w-full overflow-x-clip bg-black",
 				locked ? "h-dvh overflow-hidden" : "min-h-screen",
 			]}
 		>
@@ -75,7 +75,7 @@ const { description, title, locked = false } = Astro.props;
 		display: flex;
 		flex-direction: column;
 		font-family: "Onest variable", system-ui, sans-serif;
-		background-color: #050505;
+		/* background-color: #050550; */
 		min-height: 100vh;
 		scroll-behavior: smooth;
 	}
