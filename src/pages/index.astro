@@ -1,7 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import Layout from "../layouts/Layout.astro";
-import avatar from "../assets/avatar.jpg";
+import retrato from "../assets/retratoPorfolio.jpg";
 import Badge from "../components/Badge.astro";
 import SocialPill from "../components/SocialPill.astro";
 import SectionContainer from "../components/SectionContainer.astro";
@@ -17,17 +17,17 @@ import Project from "../components/Project.astro";
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout title="Prfolio de Ismael - Desarrollador y Programador Web con 2 años de experiencia"
+<Layout title="Ismael's portfolio - Desarrollador y Programador Web con 2 años de experiencia"
 description="Contrata a Ismael Para crear aplicaciones Web y móvil. "
 >
 	<main class="px-5">
 		<SectionContainer class="py-44 pb-32">
 			<Image
-				class="rounded-full w-22 h-22 mb-4"
-				src={avatar}
+				class="rounded-full w-25 h-25 mb-4"
+				src={retrato}
 				alt="Foto Ismael"
 				width={176}
-				height={176}
+				height={199}
 				loading="eager"
 				fetchpriority="high"
 			/>

@@ -1,5 +1,11 @@
 import type { ImageMetadata } from "astro";
 import drinksWebp from "../assets/projects/Drinks.webp";
+import mateUser from "../assets/ilz/mateUser.jpeg";
+import mateAdmEdit from "../assets/ilz/mateAdmEdit.jpeg";
+import expAdmEdit from "../assets/ilz/expAdmEdit.jpeg";
+import expeAdm from "../assets/ilz/expeAdm.jpeg";
+import servAdm from "../assets/ilz/servAdm.jpeg";
+import mateAdm from "../assets/ilz/mateAdm.jpeg";
 
 export interface ExperienceEntry {
 	date: string;
@@ -47,12 +53,12 @@ export const EXPERIENCE: ExperienceEntry[] = [
 			'"Services" view — Admin role.',
 		],
 		linkImages: [
-			drinksWebp,
-			drinksWebp,
-			drinksWebp,
-			drinksWebp,
-			drinksWebp,
-			drinksWebp,
+			mateUser,
+			mateAdmEdit,
+			mateAdm,
+			expeAdm,
+			expAdmEdit,
+			servAdm,
 		],
 		link: "/experience/company-website",
 	},
