@@ -18,6 +18,8 @@ const { description, title, locked = false } = Astro.props;
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="#050505" />
 		<meta name="description" content={description} />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
@@ -27,7 +29,7 @@ const { description, title, locked = false } = Astro.props;
 	<body class:list={[locked && "h-dvh overflow-hidden"]}>
 		<div
 			class:list={[
-				"sticky inset-0 w-full overflow-x-clip bg-black",
+				"relative inset-0 w-full overflow-x-clip bg-black",
 				locked ? "h-dvh overflow-hidden" : "min-h-screen",
 			]}
 		>
@@ -38,7 +40,7 @@ const { description, title, locked = false } = Astro.props;
 			</div>
 			<!-- Fondo: difuminado -->
 			<div
-				class="absolute left-1/2 top-[-10%] h-250 w-250 -translate-x-1/2 rounded-full bg-[radial-gradient(circle_400px_at_50%_300px,#fbfbfb36,#000)]"
+				class="pointer-events-none absolute left-1/2 top-[-10%] h-250 w-250 -translate-x-1/2 rounded-full bg-[radial-gradient(circle_400px_at_50%_300px,#fbfbfb36,#050505)]"
 			>
 			</div>
 
@@ -65,9 +67,9 @@ const { description, title, locked = false } = Astro.props;
 	</body>
 </html>
 
-<style>
+<style is:global>
 	:root {
-		color-scheme: light dark;
+		color-scheme: dark;
 	}
 
 	html,
@@ -75,7 +77,8 @@ const { description, title, locked = false } = Astro.props;
 		display: flex;
 		flex-direction: column;
 		font-family: "Onest variable", system-ui, sans-serif;
-		/* background-color: #050550; */
+		background-color: #050505;
+		color: #f5f5f5;
 		min-height: 100vh;
 		scroll-behavior: smooth;
 	}
